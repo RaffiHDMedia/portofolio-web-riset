@@ -1,0 +1,12 @@
+# LMS Design Tokens (Warm Playful EdTech — Full-App Cohesive Palette)
+- Main Canvas (NO sterile white): Warm Cream `#FBF6EE` (gives warmth and soul across all tabs).
+- Primary Dark Anchor (replaces dead black): Deep Indigo `#231E3E` (Elevated `#2F2852`) for active navigation, code player, and dark contrast blocks.
+- Tactile Depth: Use crisp colored borders + subtle `border-b-4` tactile bottom edges on cards, quiz options, and buttons so the UI feels physical and alive, NEVER flat white.
+- Full-App Color System (Apply consistently across Belajar, Kuis, and Peringkat):
+  - Sunshine Yellow: Surface `#FFF4CC`, Solid `#FFCA40`, Border `#EAB308`, Ink `#422006` (Active highlight, XP, Podium header)
+  - Warm Coral: Surface `#FFEBE5`, Solid `#FF6B4A`, Border `#FB923C`, Ink `#7C2D12` (Streak, CTA, interactive accents)
+  - Sky Cobalt: Surface `#E8F2FF`, Solid `#3B82F6`, Border `#93C5FD`, Ink `#1E3A8A` (Module 1, completed check, info)
+  - Mint Emerald: Surface `#E4FBF0`, Solid `#10B981`, Border `#6EE7B7`, Ink `#065F46` (Module 2, correct answers, progress)
+  - Soft Lavender: Surface `#F1ECFF`, Solid `#8B5CF6`, Border `#C4B5FD`, Ink `#4C1D95` (Module 3, quiz tags, badges)
+  - Berry Pink: Surface `#FFE8F0`, Solid `#F43F8E`, Border `#F9A8D4`, Ink `#831843` (Drop slots, rank badges, locked/special)
+- Strictly Banned: Plain white-on-white flat cards, sterile gray `#F7F6F9` canvas, half-applied themes where only 1 widget is colorful.

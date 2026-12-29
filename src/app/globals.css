@@ -1,26 +1,86 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+.dark {
+  --background: #09090b;
+  --foreground: #fafafa;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* IoT Dashboard Design Tokens */
+  --color-iot-canvas: #f8fafc;
+  --color-iot-surface: #ffffff;
+  --color-iot-border: #e2e8f0;
+  --color-iot-accent: #2563eb;
+  --color-iot-ink: #0f172a;
+  --color-iot-muted: #64748b;
+  --color-iot-emerald: #10b981;
+  --color-iot-amber: #f59e0b;
+  --color-iot-rose: #ef4444;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+/* Hairline engineering range slider for Auto-Threshold control */
+input[type="range"].iot-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type="range"].iot-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid #2563eb;
+  cursor: pointer;
+  transition: transform 150ms ease-out, background-color 150ms ease-out;
+}
+
+input[type="range"].iot-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.08);
+  background: #eff6ff;
+}
+
+input[type="range"].iot-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid #2563eb;
+  cursor: pointer;
+}
+
+.dark input[type="range"].iot-slider::-webkit-slider-thumb {
+  background: #18181b;
+  border-color: #3b82f6;
+}
+
+.dark input[type="range"].iot-slider::-webkit-slider-thumb:hover {
+  background: #27272a;
+}
+
+.dark input[type="range"].iot-slider::-moz-range-thumb {
+  background: #18181b;
+  border-color: #3b82f6;
 }
